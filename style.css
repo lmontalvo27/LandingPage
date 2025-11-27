@@ -1,0 +1,195 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+    margin: 0px;
+}
+
+header, .info-section, footer {
+    background: linear-gradient(180deg, rgba(0,0,0,0.6), rgba(0,0,0,0.3)) no-repeat fixed,
+    url(images/HVBackground2.png) no-repeat center center fixed;
+    background-size: cover;
+    color: gainsboro;
+    text-shadow: 0px 0px 5px black, 0px 0px 20px rgb(4, 106, 111), 0px 0px 40px rgb(4, 221, 250);
+}
+
+header, .info-section {
+    display: flex;
+    width: 100%;
+    align-self: stretch;
+    align-items: center;
+    justify-content: space-around;
+    flex-flow: row wrap;
+    gap:15%;
+}
+
+.logo{
+    font-size: 32px;
+    display: flex;
+    gap: 16px;
+}
+
+.container h1 {
+    font-size: 48px;
+    font-weight: bolder;
+    align-self: flex-start;
+    margin-bottom: -16px;
+}
+
+.subtext-info, li {
+    color: #e5e7eb;
+    font-size: 18px;
+}
+
+button {
+    background-color: #0087ad;
+    flex:0 1 auto;
+    width: 100px;
+    height: 30px;
+    border-radius:5px;
+    border: none;
+    color:#f9faf8;
+    font-weight: bold;
+    padding-bottom: 2px;
+}
+
+header ul {
+    display: flex;
+    gap:16px;
+}
+
+li {
+    list-style: none;
+    font-size: 14px;
+}
+
+a {
+    text-decoration: none;
+    color:#f9faf8
+}
+
+a:hover {
+    color:#f7601b
+}
+
+.info-section {
+    height:100vh;
+    gap:32px;
+}
+
+.info-text {
+    margin-left:15%;
+    display: flex;
+    flex-flow:column wrap;
+    flex:1;
+}
+
+.image{
+    flex: 1;
+    display:flex;
+    align-self: stretch;
+    justify-content: center;
+    align-items: center;
+    color:#1F2937;
+    margin-top: 40px;
+    margin-right:15%;
+    min-width: 300px;
+    max-height:100%;
+    overflow: hidden;
+}
+
+img {
+    width:100%;
+}
+
+.container {
+    display: flex;
+    align-self: stretch;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #1F2937;
+    color: #f9faf8;
+    flex-flow: column wrap;
+}
+
+.content {
+    flex-wrap: wrap;
+    padding: 64px;
+}
+
+.content h2{
+    font-size: 36px;
+    font-weight: bolder;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-around;
+    gap:32px;
+    flex-flow: row wrap;
+}
+
+.card {
+    max-width: 150px;
+    color: #1f293700;
+    transition:ease-in .7s;
+}
+
+.card:hover{
+    color: #f9faf8;
+}
+
+.content-img{
+    width:144px;
+    height:144px;
+
+    background-image: linear-gradient(180deg, #f7691b, rgba(0,0,0,0));
+    border-radius: 20px;
+    transition: ease 0.15;
+
+}
+
+.content-img:hover {
+    transform:scale(1.05);
+}
+
+.quote{
+    padding:80px 35%;
+    background:url(images/KnightPIC.png) no-repeat center center fixed;
+    background-size: cover;
+    font-size: 36px;
+    font-weight:lighter;
+    font-style:italic;
+    color:#1F2937;
+    text-shadow: 0 0 5px #f9faf8,
+    0 0 15px #f9faf8,
+    0 0 30px #f9faf8;
+}
+
+.quote p{
+    mix-blend-mode:luminosity;
+}
+
+.author{
+    display: flex;
+    flex-direction: row-reverse;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.sign-up-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:32px;
+    padding: 36px;
+    background-color: #616166;
+    border-radius: 5px;
+    margin: 100px auto;
+    color:#f9faf8;
+    flex-flow: row wrap;
+}
